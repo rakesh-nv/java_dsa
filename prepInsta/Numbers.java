@@ -9,9 +9,9 @@ public class Numbers {
 
         // gcd(12, 30);
 
-        // binaryToDecimal(101100001);
+        binaryToDecimal(101100001);
 
-        replaceZeroWithOne(706120678);
+        // replaceZeroWithOne(706120678);
     }
 
     public static void hcf(int num1, int num2) {
@@ -26,7 +26,6 @@ public class Numbers {
 
     public static void lcm(int num1, int num2) {
         int lcm = 0;
-
         for (int i = Math.max(num1, num2); i <= num1 * num2; i++) {
 
             if (i % num1 == 0 && i % num2 == 0) {
@@ -57,7 +56,6 @@ public class Numbers {
             binary = binary / 10;
             index++;
         }
-
         System.out.println(dece);
     }
 

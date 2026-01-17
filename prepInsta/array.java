@@ -34,10 +34,10 @@ public class array {
         // System.out.print(i + " ");
         // }
 
-        // Integer[] arrList = { 10, 20, 10, 10, 20, 30, 30, 30, 30, 0 };
+        Integer[] arrList = { 10, 20, 10, 10, 20, 30, 30, 30, 30, 0 };
 
-        // List<Integer> list = Arrays.asList(arrList);
-        // System.out.println(sortBasedOnFrequencyAndValue(list));
+        List<Integer> list = Arrays.asList(arrList);
+        System.out.println(sortBasedOnFrequencyAndValue(list));
 
         // int[] res = findDublicatesInAnArray(arr);
         // for (int i : res) {
@@ -74,11 +74,11 @@ public class array {
 
         // subsetOrNot(arr1,arr2);
 
-        int[] arr = { 100, 2, 70, 12, 90 };
+        // int[] arr = { 100, 2, 70, 12, 90 };
 
         // rankOfNumb(arr);
 
-        rotateAnArray(arr, 2);
+        // rotateAnArray(arr, 2);
 
     }
 
@@ -91,7 +91,6 @@ public class array {
             }
         }
         return max;
-
     }
 
     public static Integer smallestElementInAArray(int[] arr) {
