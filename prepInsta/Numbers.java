@@ -9,9 +9,23 @@ public class Numbers {
 
         // gcd(12, 30);
 
-        binaryToDecimal(101100001);
+        // binaryToDecimal(101100001);
 
         // replaceZeroWithOne(706120678);
+        isPrimNum(2);
+    }
+
+    public static void isPrimNum(int num){
+        boolean isPrim = true;
+        
+        for(int i=2; i< Math.sqrt(num);i++){
+            if(i<=1)
+                isPrim= false;
+            if(num % i==0){
+                isPrim = false;
+            }
+        }
+        System.out.println(isPrim);
     }
 
     public static void hcf(int num1, int num2) {
