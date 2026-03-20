@@ -34,11 +34,9 @@ public class SearchInMountain {
         }
         return start;
     }
+
  static int bs(int[] arr, int target, int start , int end) {
-        
-
         boolean isAsc = arr[start] < arr[end];
-
         while (start <= end) {
 
             int mid = start + (end - start) / 2;

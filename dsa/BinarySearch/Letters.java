@@ -3,7 +3,7 @@ package dsa.BinarySearch;
 public class Letters {
      public static void main(String[] args) {
         char[] letters = {'c', 'f', 'j'};
-        char target = 'g';
+        char target = 'f';
         System.out.println(nextGreatestLetter(letters, target));        
     }
 

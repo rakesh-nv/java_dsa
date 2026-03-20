@@ -14,24 +14,28 @@ public class InfinateArray {
 
         while (arr[end] < target) {
             int temp = end + 1;
-            end = end + (end - start + 1) * 2; // Double the ran
+            end = end + (end - start+1) * 2; // Double the ran
             start = temp;
         }
         return BinarySearch(arr, target, start, end);
     }
 
     static int BinarySearch(int[] arr, int target, int start, int end) {
+
         while (start <= end) {
-             int mid = start + (end - start) / 2;
-            if(target < arr[mid]){
-                end = mid -1;
-            }else{
+            
+            int mid = start + (end - start) / 2;
+            if (arr[mid] == target) {
+                return mid;
+            }
+            if (target < arr[mid]) {
+                end = mid - 1;
+            } else if (target > arr[mid]) {
                 start = mid + 1;
             }
-            if (arr[mid] == target) {
-                return mid; // Return the index if found
-            }
         }
-        return -1; 
+        return -1;
     }
+
+
 }

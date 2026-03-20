@@ -25,7 +25,6 @@ public class RemoveDupinArray {
             result[i] = nums[i];
         }   
         return result;
-        
     }
   
 

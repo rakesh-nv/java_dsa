@@ -3,7 +3,7 @@ package dsa.BinarySearch;
 public class orderAgnosticBS {
     public static void main(String[] args) {
         int[] arr = { 2, 4, 6, 9, 11, 12, 14, 20, 36, 48 };
-        int target = 13;
+        int target = 20;
         System.out.println(bs(arr, target));
     }
 

@@ -10,11 +10,12 @@ public class Sorting {
         // bubbleSort(arr);
         // System.out.println();
         // selectionSort(arr);
-        quickSort(arr);
+        // quickSort(arr);
         // int[] arr2 = mergeSortedArray(arr, 0, arr.length - 1);
         // for (int i : arr2) {
-        //     System.out.print(i);
+        // System.out.print(i);
         // }
+        insertionSort(arr);
     }
 
     public static void bubbleSort(int[] arr) {
@@ -48,7 +49,6 @@ public class Sorting {
         }
     }
 
-    
     public static void quickSort(int[] arr) {
         int start = 0;
         int end = arr.length - 1;
@@ -91,9 +91,9 @@ public class Sorting {
     public static int[] mergeSortedArray(int[] arr, int s, int e) {
 
         if (s >= e) {
-            return arr; 
+            return arr;
         }
-        
+
         int mid = (s + e) / 2;
 
         mergeSortedArray(arr, s, mid); // left part
@@ -138,4 +138,21 @@ public class Sorting {
             arr[j] = merger[i];
         }
     }
+
+    public static void insertionSort(int[] arr) {
+        for (int i = 1; i < arr.length; i++) {
+            int key = arr[i];
+            int j = i - 1;
+            while (j >= 0 && arr[j] > key) {
+                arr[j + 1] = arr[j];
+                j--;
+            }
+            arr[j + 1] = key;
+
+        }
+        for (int i : arr) {
+            System.out.println(i+" ");
+        }
+    }
+
 }
